@@ -1,0 +1,13 @@
+name = "ItemSwapper"
+filename = "itemswapper-fabric-1.0.0-beta.4-mc26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RPOSBQgq/versions/L12b99p2/itemswapper-fabric-1.0.0-beta.4-mc26.4.jar"
+hash-format = "sha512"
+hash = "a47f0e5cf383c798552e098390774e4bb4241fa2b49f418aa842a853aee22978fc8e1ea729f6c01ed11d9f050ec3dd968eac399c41f46a7a1f46615caf98c95d"
+
+[update]
+[update.modrinth]
+mod-id = "RPOSBQgq"
+version = "L12b99p2"

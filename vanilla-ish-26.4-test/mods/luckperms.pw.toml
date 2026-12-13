@@ -1,0 +1,13 @@
+name = "LuckPerms"
+filename = "LuckPerms-Fabric-5.5.95.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/Vebnzrzj/versions/PAvmRw2e/LuckPerms-Fabric-5.5.95.jar"
+hash-format = "sha512"
+hash = "9c954961507ad2829413caf5efe72ac165e5ef17a5614b80e2f8c143270e00790349eeca109cf15e39f2f0e983f150daafa4d322216efaa735bb3eba03d97f5e"
+
+[update]
+[update.modrinth]
+mod-id = "Vebnzrzj"
+version = "PAvmRw2e"

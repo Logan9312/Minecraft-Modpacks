@@ -1,0 +1,13 @@
+name = "Armor Poser"
+filename = "ArmorPoser-fabric-26.4-17.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PFwYNrHb/versions/WPVoBNp3/ArmorPoser-fabric-26.4-17.0.1.jar"
+hash-format = "sha512"
+hash = "19fb4e4430943b5cd2dc8d79409ceba74b129dab2a371ab9ae119584440c8b1a9c43f8eea5d2edc87b92015f556d5e9b1fcc68d43c6a1ee3d6f0984d735185f9"
+
+[update]
+[update.modrinth]
+mod-id = "PFwYNrHb"
+version = "WPVoBNp3"
