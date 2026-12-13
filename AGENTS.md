@@ -34,9 +34,24 @@ Before adding/updating mods or running any pack sync:
    removals. Deploy only the authorized changes. Never run `packwiz update --all`
    as part of a single-mod addition unless explicitly requested.
 
-For Vanilla Ish, Gurt's current host is `192.168.1.217` and its instance directory
-is `/home/amp/.ampdata/instances/Gurt01/Minecraft`. Verify the target each time;
-do not store SSH passwords, API keys, or license keys in this repository.
+For Vanilla Ish, Gurt runs under AMP 3 (migrated November 2026) in Proxmox
+container 100 (`AMP`, which answers on `192.168.1.217` and `192.168.1.247`) on the
+Proxmox host `192.168.1.50`. The Minecraft server runs in a rootless Podman
+container owned by `amp`. Its live directory on the AMP host is
+`/opt/cubecoders/amp3/data/Datastores/Default/hotdogs-boiled-in-milk-with-vanilla-extract-a89689a1/minecraft`,
+mounted as `/amp/minecraft` inside the container. The world is `world`, and the
+server's MOTD is "Hotdogs boiled in milk with vanilla extract".
+
+- The old AMP 2 path `/home/amp/.ampdata/instances/Gurt01/Minecraft` is stale and
+  holds only a leftover `bluemap` folder. The `gurt01-e41f4d6b` datastore is not
+  the live server either.
+- Direct SSH to `amp@192.168.1.217` no longer accepts the available keys. Repeated
+  failed attempts get connections reset, so don't retry it in a loop. Working route:
+  SSH to the Proxmox host, then `pct exec 100 -- <command>`.
+- Verify the target each time: find the running `java ... fabric.jar` process and
+  confirm its `/amp` mount in `/proc/<pid>/mountinfo` points at the datastore above.
+
+Do not store SSH passwords, API keys, or license keys in this repository.
 
 ## Deployment and verification
 
