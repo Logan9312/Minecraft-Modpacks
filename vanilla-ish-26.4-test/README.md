@@ -17,17 +17,26 @@ not published.** Gurt stays on the 26.3 pack until this one is ready.
 
 - All 62 JARs downloaded and checked against their hashes.
 - Every declared dependency and `breaks` range is satisfied.
-- A dedicated server with the 43 server-side mods boots on a fresh flat world
-  (152 mods including nested), reaches "Done", and stops cleanly. Not yet tested
-  on a real client or with a copy of the Gurt world.
+- The `check-packs` workflow boots a dedicated server with the 43 server-side mods
+  and all 28 datapacks on a fresh flat world. It reaches "Done" and stops cleanly.
+  Not yet tested on a real client or with a copy of the Gurt world.
+
+## Datapacks
+
+- Vanilla Tweaks datapacks and crafting tweaks are the 26.4 versions from
+  [Vanilla Tweaks](https://vanillatweaks.net/), with the same selection as the 26.3 pack.
+- Nubz' Ancient Flowers is
+  [v1.1.1-gurt26.4](https://github.com/Logan9312/nubz-ancient-flowers/releases/tag/v1.1.1-gurt26.4)
+  from the `minecraft-26.4` branch of the fork. It has the same behaviour as Gurt's 26.3
+  build, in the JSON format that 26.4 requires.
 
 ## Blockers before Gurt can move to 26.4
 
 - **Immersive Paintings has no 26.4 build.** Gurt's world contains placed
   paintings. Starting the world without the mod would delete them.
-- **Datapacks are still the 26.3 files.** All 26 bundled zips declare a maximum
-  data-pack format of 121 or lower. 26.4 uses 129. Each needs a 26.4 release
-  (Vanilla Tweaks, Nubz' Ancient Flowers, Universal Dying) or testing.
 - **Color Splash** (datapack and resource pack) and **ModelApplier** don't have 26.4
-  builds on Modrinth yet. Their entries still point at the 26.3 files.
+  builds on Modrinth yet. Their entries still point at the 26.3 files. They load on
+  26.4 but haven't been played with.
+- **Universal Dying** is still the 1.26–1.26.2 zip. It loads on 26.4 but hasn't been
+  played with.
 - Minecraft 26.4.1-rc-1 is out. Expect to re-pin for the hotfix.
