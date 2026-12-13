@@ -1,0 +1,101 @@
+# Checks packs on pull requests and pushes. Never publishes.
+# For each changed pack: the packwiz index is up to date, every download matches
+# its hash, and a dedicated server with the server-side files boots to "Done".
+name: Check packs
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-packs-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  discover:
+    name: Find changed packs
+    # Shared LoganLab runners; pull requests from forks use GitHub-hosted runners.
+    runs-on: ${{ (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository) && 'ubuntu-latest' || fromJSON('["self-hosted","Linux","X64","loganlab"]') }}
+    timeout-minutes: 5
+    outputs:
+      packs: ${{ steps.find.outputs.packs }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: find
+        shell: bash
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          all="$(find . -mindepth 2 -maxdepth 2 -name pack.toml -printf '%h\n' | sed 's#^\./##' | sort)"
+          if [[ "$EVENT" == workflow_dispatch || -z "$BASE" || "$BASE" =~ ^0+$ ]]; then
+            changed_files=".github/workflows/check-packs.yml"
+          else
+            changed_files="$(git diff --name-only "$BASE" "$HEAD")"
+          fi
+          if grep -qE '^\.github/(workflows/check-packs\.yml|scripts/check_pack\.py)$' <<< "$changed_files"; then
+            packs="$all"
+          else
+            packs="$(while read -r p; do grep -q "^$p/" <<< "$changed_files" && echo "$p"; done <<< "$all" || true)"
+          fi
+          json="$(jq -cnR '[inputs | select(length > 0)]' <<< "$packs")"
+          echo "Packs to check: $json"
+          echo "packs=$json" >> "$GITHUB_OUTPUT"
+
+  check:
+    name: Check ${{ matrix.pack }}
+    needs: discover
+    if: needs.discover.outputs.packs != '[]'
+    runs-on: ${{ (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository) && 'ubuntu-latest' || fromJSON('["self-hosted","Linux","X64","loganlab"]') }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        pack: ${{ fromJSON(needs.discover.outputs.packs) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache: false
+      - name: Install packwiz
+        run: go install github.com/packwiz/packwiz@dfd8b68a4796
+
+      - name: Index is up to date
+        working-directory: ${{ matrix.pack }}
+        run: |
+          packwiz refresh
+          if [[ -n "$(git status --porcelain -- .)" ]]; then
+            git status --short -- .
+            echo "::error::${{ matrix.pack }} is out of date with its packwiz index. Run 'packwiz refresh' in ${{ matrix.pack }} and commit the result."
+            exit 1
+          fi
+
+      - name: Find Java version
+        id: java
+        run: echo "version=$(python3 .github/scripts/check_pack.py java-version '${{ matrix.pack }}')" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ steps.java.outputs.version }}
+
+      - name: Verify downloads and boot a dedicated server
+        run: python3 .github/scripts/check_pack.py check '${{ matrix.pack }}' "$RUNNER_TEMP/pack-check"
+
+      - name: Upload server log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: server-log-${{ matrix.pack }}
+          path: ${{ runner.temp }}/pack-check/server.log
+          if-no-files-found: ignore
