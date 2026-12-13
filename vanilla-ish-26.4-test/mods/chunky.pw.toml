@@ -1,0 +1,13 @@
+name = "Chunky"
+filename = "Chunky-Fabric-1.5.120.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fALzjamp/versions/TixXfsPc/Chunky-Fabric-1.5.120.jar"
+hash-format = "sha512"
+hash = "a851c730b1b7bcbbd7a15c67acad6ad4fd7033831bdac95b84f0b59b8f44c7e1a5717fc3c1d4d86e917264d94ddbb8ac3040ef938c805883c5a8e66f43085da3"
+
+[update]
+[update.modrinth]
+mod-id = "fALzjamp"
+version = "TixXfsPc"

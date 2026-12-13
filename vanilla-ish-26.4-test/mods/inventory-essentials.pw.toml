@@ -1,0 +1,13 @@
+name = "Inventory Essentials"
+filename = "inventoryessentials-fabric-26.4-26.4.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Boon8xwi/versions/X6p1Jr3a/inventoryessentials-fabric-26.4-26.4.0.1.jar"
+hash-format = "sha512"
+hash = "c71e61ba6556d7df362e229d77115d408f0d72be7e37d742ad1cdcff93d59844b319ce7afb0865505c5728c87cdb4e267fe11e94208c81d910ccfc01361354ab"
+
+[update]
+[update.modrinth]
+mod-id = "Boon8xwi"
+version = "X6p1Jr3a"

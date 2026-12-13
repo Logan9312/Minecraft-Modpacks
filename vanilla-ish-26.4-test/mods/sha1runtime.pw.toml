@@ -1,0 +1,13 @@
+name = "Runtime Hash Updater"
+filename = "SHA1Runtime-26.4-1.4.5.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/YoRtMPzM/versions/viT2eoXW/SHA1Runtime-26.4-1.4.5.jar"
+hash-format = "sha512"
+hash = "ce059cc46552fed610ef66380b08cce6366cecccb21a770cc6cbb9885cc54115eb33643e1a7cc60f0486007f56d64288d4494741410ca33887fd1dbdebaf2547"
+
+[update]
+[update.modrinth]
+mod-id = "YoRtMPzM"
+version = "viT2eoXW"

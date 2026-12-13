@@ -1,0 +1,8 @@
+name = "Experimental Player Carts"
+filename = "experimental-player-carts-0.1.5.jar"
+side = "server"
+
+[download]
+url = "https://github.com/Logan9312/Experimental-Player-Carts/releases/download/v0.1.5/experimental-player-carts-0.1.5.jar"
+hash-format = "sha512"
+hash = "da0aa8ddd7a7b3ded404737f92843a879bb5fb6949b8f60a808741ca5a933d0252c1b158825d36ed041317d7dce03bf6319bd4e0d1f64040a4d4359990cd1c09"

@@ -1,0 +1,13 @@
+name = "BlueMap Marker Manager"
+filename = "bmm-fabric-2.2.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/a8UoyV2h/versions/L3jOFlW6/bmm-fabric-2.2.0.jar"
+hash-format = "sha512"
+hash = "d6e78c46da026d2b5655533f463cce7c277cc5bc5758622c96ada17aa5ce04e3350e7c841996a86874c4fe1f197922b67e0218b348dad9ddd4644bfb8c03ebdc"
+
+[update]
+[update.modrinth]
+mod-id = "a8UoyV2h"
+version = "L3jOFlW6"
