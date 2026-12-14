@@ -223,6 +223,11 @@ hash = "4acee60ca1715290c002e05117e182c32193b115fb24b339ac23f9b353491c4a"
 metafile = true
 
 [[files]]
+file = "mods/disconnect-packet-fix.pw.toml"
+hash = "f1a1e375f2201e41dc4e9b88c5c2a6136fcf0177412b860f63bf4750f70decef"
+metafile = true
+
+[[files]]
 file = "mods/durability-tooltip.pw.toml"
 hash = "6e035ddb3bb87018d43e6a33b0f6ecea69e907072b310cc2f7ad4268c93cbd43"
 metafile = true
