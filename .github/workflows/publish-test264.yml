@@ -2,7 +2,7 @@ name: Publish Vanilla Ish 26.4 alpha
 
 on:
   push:
-    tags: ['vanilla-ish-26.4-test-1']
+    tags: ['vanilla-ish-26.4-test-2']
 
 permissions:
   contents: read
@@ -32,14 +32,14 @@ jobs:
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
           modrinth-featured: false
           files: vanilla-ish-26.4-test.mrpack
-          name: Vanilla Ish 26.4 Test
-          version: 1.2.0-alpha.1
+          name: Vanilla Ish 26.4 Alpha 2
+          version: 1.2.0-alpha.2
           version-type: alpha
           game-versions: '26.4'
           loaders: fabric
           changelog: |
-            Install this alpha in a separate instance. Keep your 26.3 instance to play on Gurt until the server upgrades.
+            Removed AppleSkin from the client and server because it crashed the 26.4 client on startup. If you installed Alpha 1 manually, remove the old AppleSkin JAR or use a fresh instance.
 
-            The pack includes 67 mods and 28 datapacks for testing on Fabric Loader 0.20.1. It uses the Gurt builds of [Immersive Paintings](https://github.com/Logan9312/ImmersivePaintings/releases/tag/v0.0.1-gurt26.4) and [Head Index](https://github.com/Logan9312/HeadIndex/releases/tag/v1.2.2-gurt26.4).
+            The 45-mod client joined a local Fabric 0.20.1 server with 47 mods and 28 datapacks. Voice chat connected.
 
-            Bundles Beyond, Continuity, Item Model Browser and Voxy are absent from this client build. The server passed its startup test. We still need to test a multiplayer join with the full client pack.
+            This build includes the Gurt forks of [Immersive Paintings](https://github.com/Logan9312/ImmersivePaintings/releases/tag/v0.0.1-gurt26.4) and [Head Index](https://github.com/Logan9312/HeadIndex/releases/tag/v1.2.2-gurt26.4).

@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "8e2a70910c1e2ae1152e639fa0a69c084093ce9f339afab0764f680ad99ebbe1"
+hash = "2b2b12d59bd292a8154fdbe06a922596ef52faa166116603add057da8046d8e9"
 
 [[files]]
 file = "SKIPPED_MODS.md"
-hash = "006964ca2847cb742e7d6a770ff04f14f7317c262f39951a3a868900fcec9f3c"
+hash = "9d9f7e036e4c0f86af151618357aa071a3b9d78721fe592ab259d1bf73e2738b"
 
 [[files]]
 file = "datapacks/Nubz Ancient Flowers_1.1.1-gurt26.4.zip"
@@ -125,11 +125,6 @@ hash = "cdbd5b8a1320d3ccaa14f5a1aaf4d14fe50100599dfb707ad8f1c2f4bbc9ed6a"
 [[files]]
 file = "mods/accessible-step.pw.toml"
 hash = "19201c221d0e786aed1fd33af8faf7fbf143fb9d8f7f950d669fe513a9d63bce"
-metafile = true
-
-[[files]]
-file = "mods/appleskin.pw.toml"
-hash = "c1793bec751b3f47209651374668acb769b43975ff9fa18384c59a56e6a6da24"
 metafile = true
 
 [[files]]
