@@ -1,12 +1,12 @@
 name = "Vanilla Ish — 26.4 Test"
 author = "Logan"
-version = "1.2.0-alpha.1"
+version = "1.2.0-alpha.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "4ebf6e1a1a4cb2e6886416d262894c337baeb96701f972801be932d718e7a2b9"
+hash = "1693a53f0fb9f56522694927e78094f126b4e04348b7035e710baa7478d3938a"
 
 [versions]
 fabric = "0.20.1"

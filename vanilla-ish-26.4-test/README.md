@@ -1,7 +1,7 @@
 # Vanilla Ish — 26.4 Test
 
-Install this alpha in a separate instance to test Minecraft 26.4.
-Keep your 26.3 instance to play on Gurt until the server upgrades.
+Install Alpha 2 in a fresh Minecraft 26.4 instance. If you installed Alpha 1
+manually, remove the old AppleSkin JAR before launching.
 
 - Minecraft 26.4, Fabric Loader 0.20.1, Fabric API 0.169.4+26.4.
 - 60 Modrinth mods pinned to 26.4 builds, choosing stable over preview. 14 are
@@ -14,17 +14,17 @@ Keep your 26.3 instance to play on Gurt until the server upgrades.
   [Immersive Paintings](https://github.com/Logan9312/ImmersivePaintings/releases/tag/v0.0.1-gurt26.4)
   runs on both sides and [Head Index](https://github.com/Logan9312/HeadIndex/releases/tag/v1.2.2-gurt26.4)
   runs on the server.
-- AppleSkin 3.0.10, BlueMap Entities 1.6 and FabricExporter 1.0.22 use the same
-  JARs as Gurt on 26.3. All three loaded on the 26.4 server.
+- BlueMap Entities 1.6 and FabricExporter 1.0.22 use the same JARs as Gurt
+  on 26.3. Both loaded on the 26.4 server.
 - See [SKIPPED_MODS.md](SKIPPED_MODS.md) for the mods left out of this pack.
 
-## Testing so far
+## Testing
 
-- All 67 mod JARs match their pinned hashes. The dedicated server starts and
-  stops cleanly with 48 mods and all 28 datapacks on a fresh flat world.
-- The 26.4 world audit used these same 48 server JARs plus a local build of
-  AudioPlayer Roleplay. All 13 placed Immersive Paintings survived the upgrade.
-- A multiplayer join with the full 26.4 client pack still needs testing.
+The 45-mod client joined a local 26.4 server with 47 mods and 28 datapacks.
+Voice chat connected. Microphone audio was unavailable on the test machine.
+
+The earlier 26.4 world audit also included AppleSkin and AudioPlayer Roleplay.
+All 13 placed Immersive Paintings survived that upgrade.
 
 ## Datapacks
 
@@ -35,10 +35,9 @@ Keep your 26.3 instance to play on Gurt until the server upgrades.
   from the `minecraft-26.4` branch of the fork. It has the same behaviour as Gurt's 26.3
   build, in the JSON format that 26.4 requires.
 
-## Gameplay checks before upgrading Gurt
+## Gameplay checks
 
-- Check that AppleSkin displays hunger information and that the client renders
-  the existing Immersive Paintings on a copy of Gurt.
+- Check that the existing custom paintings render when you join Gurt.
 - **Color Splash** (datapack and resource pack) and **ModelApplier** don't have 26.4
   builds on Modrinth yet. Their entries still point at the 26.3 files. They load on
   26.4 but haven't been played with.
