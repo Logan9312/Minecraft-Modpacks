@@ -1,0 +1,8 @@
+name = "Immersive Paintings"
+filename = "immersive_paintings-fabric-26.4-0.0.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Logan9312/ImmersivePaintings/releases/download/v0.0.1-gurt26.4/immersive_paintings-fabric-26.4-0.0.1.jar"
+hash-format = "sha512"
+hash = "d8cb2605f8f7e5b96cf8b9d6f01e24f441756e2acf82093750f852673b27404c0992a25ec52cdc5bcbda3a5afd881d5317057640b9368f6802644c8eb286ff17"

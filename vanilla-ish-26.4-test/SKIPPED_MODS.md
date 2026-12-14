@@ -9,18 +9,16 @@
   use it.
 - **CICADA**: no mod in the pack depends on it.
 
-## Waiting on 26.4 builds
+## Server mods omitted from the test pack
 
-Add back when a 26.4 Fabric build exists:
+- **AudioPlayer Roleplay** ran from an unreleased local build during the world
+  audit. The saved custom goat horns use base AudioPlayer, which remains in the pack.
+- **Disconnect Packet Fix** is in the 26.3 production manifest. It was absent
+  from the live server and the 26.4 world audit.
 
-- **Immersive Paintings**: needed for the world's placed paintings, so it blocks
-  deployment.
-- AppleSkin
-- AudioPlayer Roleplay
-- BlueMap Entities
+## Client mods awaiting 26.4 builds
+
 - Bundles Beyond
 - Continuity
-- FabricExporter
-- Head Index
 - Item Model Browser
 - Voxy
