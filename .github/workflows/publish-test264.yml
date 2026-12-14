@@ -1,0 +1,45 @@
+name: Publish Vanilla Ish 26.4 alpha
+
+on:
+  push:
+    tags: ['vanilla-ish-26.4-test-1']
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache: false
+      - name: Install packwiz
+        run: go install github.com/packwiz/packwiz@170b22d78595
+      - name: Verify the index and export the alpha
+        working-directory: vanilla-ish-26.4-test
+        run: |
+          packwiz refresh
+          git diff --exit-code -- .
+          packwiz modrinth export -o ../vanilla-ish-26.4-test.mrpack -y
+      - uses: Kir-Antipov/mc-publish@c23376546a97f5ba7984e94445da359459b14419 # v3.3
+        with:
+          modrinth-id: qsdVPo35
+          modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
+          modrinth-featured: false
+          files: vanilla-ish-26.4-test.mrpack
+          name: Vanilla Ish 26.4 Test
+          version: 1.2.0-alpha.1
+          version-type: alpha
+          game-versions: '26.4'
+          loaders: fabric
+          changelog: |
+            Install this alpha in a separate instance. Keep your 26.3 instance to play on Gurt until the server upgrades.
+
+            The pack includes 67 mods and 28 datapacks for testing on Fabric Loader 0.20.1. It uses the Gurt builds of [Immersive Paintings](https://github.com/Logan9312/ImmersivePaintings/releases/tag/v0.0.1-gurt26.4) and [Head Index](https://github.com/Logan9312/HeadIndex/releases/tag/v1.2.2-gurt26.4).
+
+            Bundles Beyond, Continuity, Item Model Browser and Voxy are absent from this client build. The server passed its startup test. We still need to test a multiplayer join with the full client pack.

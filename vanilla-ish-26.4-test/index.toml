@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "a31e8e631792ac238b0c48acccc5baa6806a40d99753857763fb224d575f19ba"
+hash = "8e2a70910c1e2ae1152e639fa0a69c084093ce9f339afab0764f680ad99ebbe1"
 
 [[files]]
 file = "SKIPPED_MODS.md"
