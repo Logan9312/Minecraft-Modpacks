@@ -1,7 +1,7 @@
 # Vanilla Ish — 26.4 Test
 
-Work-in-progress 26.4 copy of the Gurt pack (`vanilla-ish`). **Not deployed and
-not published.** Gurt stays on the 26.3 pack until this one is ready.
+Install this alpha in a separate instance to test Minecraft 26.4.
+Keep your 26.3 instance to play on Gurt until the server upgrades.
 
 - Minecraft 26.4, Fabric Loader 0.20.1, Fabric API 0.169.4+26.4.
 - 60 Modrinth mods pinned to 26.4 builds, choosing stable over preview. 14 are
