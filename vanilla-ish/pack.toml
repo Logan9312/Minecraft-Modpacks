@@ -1,16 +1,16 @@
 name = "Vanilla Ish"
 author = "Logan"
-version = "1.1.0"
+version = "1.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "a594584855fafacdd2b629a1a9b151ef4558f9b053c2b55fca52ba4712093700"
+hash = "9796cfa6c8604ed8faad15b3886d25ab2c264967c22053f25770bb437b481881"
 
 [versions]
-fabric = "0.19.5"
-minecraft = "26.3"
+fabric = "0.20.1"
+minecraft = "26.4"
 
 [options]
 datapack-folder = "datapacks"

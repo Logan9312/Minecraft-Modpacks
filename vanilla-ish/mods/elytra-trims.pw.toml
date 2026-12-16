@@ -1,12 +1,13 @@
 name = "Elytra Trims"
-filename = "elytratrims-fabric-4.9.1+26.3.jar"
+filename = "elytratrims-fabric-4.9.6+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/XpzGz7KD/versions/KiDLWRiF/elytratrims-fabric-4.9.1%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/XpzGz7KD/versions/4yYyRHRR/elytratrims-fabric-4.9.6%2B26.4.jar"
 hash-format = "sha512"
-hash = "8a885f9fafa0faa5b1192ebd10ef2eae1c0b02b11296ccf9f952c744710f4a8d3f48f4f7716933e268a330a173f95ed634d5deb4054012b1f01b77bc54ae6925"
+hash = "68a732dd1541c32216e4786ff2aadfcea46753ef1de9e59d79895f456b2f0835b6991bf807f7d6274f7df9943ae41fb74029227960d2de1558d49b22208facd2"
 
+[update]
 [update.modrinth]
 mod-id = "XpzGz7KD"
-version = "KiDLWRiF"
+version = "4yYyRHRR"

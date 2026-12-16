@@ -1,8 +1,0 @@
-name = "Head Index"
-filename = "headindex-1.2.2-gurt26.4.jar"
-side = "server"
-
-[download]
-url = "https://github.com/Logan9312/HeadIndex/releases/download/v1.2.2-gurt26.4/headindex-1.2.2-gurt26.4.jar"
-hash-format = "sha512"
-hash = "cde8b72edfe8e9dcb9435902ac714762bad29a1da1a7d6d80a1d844b238e3a45a933b2629b19a69d6040d8b4d4c614f73e3b1b4385141e9c0522c543901b8f8b"

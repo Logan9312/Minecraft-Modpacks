@@ -1,12 +1,13 @@
 name = "AudioPlayer"
-filename = "audioplayer-fabric-2.5.0+26.3.jar"
+filename = "audioplayer-fabric-2.5.2+26.4.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/SRlzjEBS/versions/upaUhCkh/audioplayer-fabric-2.5.0%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/SRlzjEBS/versions/AD1asXgO/audioplayer-fabric-2.5.2%2B26.4.jar"
 hash-format = "sha512"
-hash = "c952b36b08a7aaf088ffd6bcdc5f30b7a2922a62cb45e67736b86c928227ef069a89a987b1ee6aab0eb9cafb637f143e327a10cc7098d1f5d2500b2b21d7d44a"
+hash = "23026a633e23d1625e6482547c8d8446ee89408ccb5ffd22db0b8377cf6dd4538ab91298f57c4721f05024ad90ec4b6f7dfb92c427d3a50a405b94813d76d24d"
 
+[update]
 [update.modrinth]
 mod-id = "SRlzjEBS"
-version = "upaUhCkh"
+version = "AD1asXgO"
