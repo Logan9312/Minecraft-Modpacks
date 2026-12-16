@@ -1,22 +1,41 @@
-# Vanilla Ish — 26.3
+# Vanilla Ish — 26.4
 
-The pack used by Gurt. The previous 26.2 pack is preserved in Git history.
+The pack used by Gurt. It's the same mod set as 26.4 Alpha 2, which Gurt has run
+since the 26.4 upgrade. The 26.3 pack is preserved in Git history.
 
-Validated on a separate copy of Gurt before deployment. It includes alpha/beta
-mods, Etched alpha.8, Experimental Player Carts 0.1.4, and Immersive Paintings
-from [PR 157](https://github.com/Luke100000/ImmersivePaintings/pull/157),
-commit `7725da3ae5d7fd6d4e2dced1f169467d969e6aa1` (GPL-3.0).
-Corresponding source archives are included with the GitHub test release.
+Install it in a fresh Minecraft 26.4 instance. If you installed Alpha 1
+manually, remove the old AppleSkin JAR before launching.
 
-FabricExporter keeps the tested 1.0.22 build. Voxy uses the official 0.2.20-beta
-release for 26.3, with compatible Sodium 0.9.2 and Iris 1.11.7.
+- Minecraft 26.4, Fabric Loader 0.20.1, Fabric API 0.169.4+26.4.
+- 60 Modrinth mods pinned to 26.4 builds, choosing stable over preview. 14 are
+  still alpha/beta/RC builds (Armor Poser, AudioPlayer, Camera Utils, Chat Signing
+  Hider, Datapack Injector, Enhanced Groups, Inhabitor, ItemSwapper, Mod Menu,
+  Peek, Server Resource Pack Checker, Simple Voice Chat, Status, View Distance Fix).
+- Etched 5.1.0-fabric.0-alpha.9 and Experimental Player Carts 0.1.5 come from
+  their GitHub releases.
+- The pack pins two Gurt forks from GitHub.
+  [Immersive Paintings](https://github.com/Logan9312/ImmersivePaintings/releases/tag/v0.0.1-gurt26.4)
+  runs on both sides and [Head Index](https://github.com/Logan9312/HeadIndex/releases/tag/v1.2.2-gurt26.4)
+  runs on the server.
+- BlueMap Entities 1.6 and FabricExporter 1.0.22 use the same JARs as Gurt
+  on 26.3. Both load on 26.4.
+- See [SKIPPED_MODS.md](SKIPPED_MODS.md) for the mods dropped from the 26.3 pack.
 
-Vanilla Tweaks datapacks and crafting tweaks come from
-[Vanilla Tweaks](https://vanillatweaks.net/), updated for 26.3.
-Nubz' Ancient Flowers retains its original files with a 26.3 compatibility overlay for predicate, item-modifier,
-loot-table, and advancement JSON formats. Gameplay behavior still needs testing.
-Name Formatting Station is no longer included.
+## Testing
 
-Existing 26.2 worlds need a one-time migration of Color Splash trim and ingredient
-material references from `more_colors:` to `colorsplash:` before using this pack.
-Gurt is migrated separately; installing the pack does not migrate a world.
+Before deployment, a copy of Gurt was upgraded to 26.4 and checked against the
+original. No chunks, entities, player data or scoreboard data were lost. All 13
+placed Immersive Paintings survived the upgrade. The 45-mod client joined a local
+26.4 server with 47 mods and 28 datapacks, and voice chat connected.
+
+## Datapacks
+
+- Vanilla Tweaks datapacks and crafting tweaks are the 26.4 versions from
+  [Vanilla Tweaks](https://vanillatweaks.net/), with the same selection as the 26.3 pack.
+- Nubz' Ancient Flowers is
+  [v1.1.1-gurt26.4](https://github.com/Logan9312/nubz-ancient-flowers/releases/tag/v1.1.1-gurt26.4)
+  from the `minecraft-26.4` branch of the fork. It has the same behaviour as Gurt's 26.3
+  build, in the JSON format that 26.4 requires.
+- **Color Splash** (datapack and resource pack) and **ModelApplier** don't have 26.4
+  builds on Modrinth yet. Their entries still point at the 26.3 files, which load on 26.4.
+- **Universal Dying** is still the 1.26–1.26.2 zip. It loads on 26.4.

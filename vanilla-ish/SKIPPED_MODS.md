@@ -1,6 +1,26 @@
-# Skipped or Replaced Mods
+# Mods dropped from the 26.3 pack
 
-The enabled Modrinth profile list included these files that were not added exactly:
+## Removed
 
-- `ultralib-1.0.5+1.21.9.jar`: skipped. UltraLib currently has Modrinth versions for `1.21.9` and `1.21.10`, but no `26.2` Fabric version.
-- `sit-fabric-26.1.1-1.5.1.jar`: not added exactly. Replaced with `polysit-0.9.11+mc.26.2.jar`, which is a `26.2` Fabric sitting mod available on Modrinth.
+- AppleSkin 3.0.10 crashes the 26.4 client on startup. It is omitted from both
+  sides until a compatible build is available.
+- **Straw Statues**: no statues are placed on Gurt. They appear only in recipe-book
+  data.
+- **Puzzles Lib**: needed only by Straw Statues.
+- **Silk**: needed only by BlueMap Marker Manager 2.1.x. BMM 2.2.0 for 26.4 doesn't
+  use it.
+- **CICADA**: no mod in the pack depends on it.
+
+## Server mods omitted
+
+- **AudioPlayer Roleplay** ran from an unreleased local build during the world
+  audit. The saved custom goat horns use base AudioPlayer, which remains in the pack.
+- **Disconnect Packet Fix** was in the 26.3 manifest but absent from the live
+  server and the 26.4 world audit.
+
+## Client mods awaiting 26.4 builds
+
+- Bundles Beyond
+- Continuity
+- Item Model Browser
+- Voxy
