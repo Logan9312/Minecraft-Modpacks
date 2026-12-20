@@ -6,12 +6,12 @@ since the 26.4 upgrade. The 26.3 pack is preserved in Git history.
 Install it in a fresh Minecraft 26.4 instance. If you installed Alpha 1
 manually, remove the old AppleSkin JAR before launching.
 
-- Minecraft 26.4, Fabric Loader 0.20.1, Fabric API 0.169.4+26.4.
+- Minecraft 26.4, Fabric Loader 0.20.1, Fabric API 0.170.0+26.4.1 (also supports 26.4).
 - 60 Modrinth mods pinned to 26.4 builds, choosing stable over preview. 14 are
   still alpha/beta/RC builds (Armor Poser, AudioPlayer, Camera Utils, Chat Signing
   Hider, Datapack Injector, Enhanced Groups, Inhabitor, ItemSwapper, Mod Menu,
   Peek, Server Resource Pack Checker, Simple Voice Chat, Status, View Distance Fix).
-- Etched 5.1.0-fabric.0-alpha.9 and Experimental Player Carts 0.1.5 come from
+- Etched 5.1.0-fabric.0-alpha.9 and Experimental Player Carts 0.1.6 come from
   their GitHub releases.
 - The pack pins two Gurt forks from GitHub.
   [Immersive Paintings](https://github.com/Logan9312/ImmersivePaintings/releases/tag/v0.0.1-gurt26.4)

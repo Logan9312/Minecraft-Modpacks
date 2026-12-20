@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "51310301f0a4e8066ddcf943f79d3ecdb188821612059e61d7131171f9af5277"
+hash = "cf540c03cafabfce9395617b0ff1802fef86bd242e98c2f361266a11373f374e"
 
 [[files]]
 file = "SKIPPED_MODS.md"
@@ -169,7 +169,7 @@ metafile = true
 
 [[files]]
 file = "mods/chat-heads.pw.toml"
-hash = "0be21258836c8fc4c9f357d1bcf3c5d8e2e4783be185f9d33c7519a082b53256"
+hash = "0d1b5809ad943eb5f981fed8e44edade646c8a4456c1dec68a39ebf71c3429f2"
 metafile = true
 
 [[files]]
@@ -179,7 +179,7 @@ metafile = true
 
 [[files]]
 file = "mods/chunky.pw.toml"
-hash = "36c3a79376fa91158fd362bd348e6505d0e2d2a20bbf2cbcec272ed1b1f9a0a9"
+hash = "38c299727b47c73e1438c4fa9d16d425cae52823671d74023e68d5dc1d205617"
 metafile = true
 
 [[files]]
@@ -204,7 +204,7 @@ metafile = true
 
 [[files]]
 file = "mods/elytra-trims.pw.toml"
-hash = "1d4aa70f7075d4fa768e6d452b629bfc30811566177af1858bab240b088d648b"
+hash = "c57c0740f23137ef16f359a8160364f2a94d3d0281761213e0749864d7a5a7c5"
 metafile = true
 
 [[files]]
@@ -214,12 +214,12 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "ccf2f24d53d8cbf7d13dc619a49e1589f73e340f61ff76c8ab9482064a168db7"
+hash = "0321700cec783a0f62ed372e784061fd47b9238f3db64d6b07112844bec8f2f0"
 metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "15b6d751bf0445f2bc104c7bbb109e6d85c556374ee185f06aec7cef053505be"
+hash = "9f834f5c992aab6addba1b554a63c4e0b974de44cb92526ee84aea18142eef00"
 metafile = true
 
 [[files]]
@@ -234,12 +234,12 @@ metafile = true
 
 [[files]]
 file = "mods/experimental-player-carts.pw.toml"
-hash = "17695a68c60a97661a82ee7092353b7638564c45f1df5642a1aa9533eae386f6"
+hash = "2cc1695efdda357b2821ca6db31dd9a439654bc17f85a1e6f07f617abfa1b58e"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "4d8f8ff6949a96eee7a0a6133323771ec6fd36ed4922c83f4bfa0ace4b1fa4ad"
+hash = "dba3b233ae8f967a94f5a3a0db984cbb8f5e6322aed789a4cc26654377c781d3"
 metafile = true
 
 [[files]]
@@ -299,7 +299,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "b347d33f8862defad81f15b01f394a22a9be07b58fa17589919e7f22f6cd0953"
+hash = "6111cc8a8cd9eb29f54bbdd81fa2c1ca9c7c2b6816e3936413a8efc822a312ca"
 metafile = true
 
 [[files]]
@@ -309,7 +309,7 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "65ed0051a7c9eee422a5fd8cb2836def9332fde13e071bbc0d4978332254d33d"
+hash = "f3fc83957ab90eb829f9a15e7399a17f98842e03507bde78b0e0ef1daf5866fa"
 metafile = true
 
 [[files]]
@@ -319,12 +319,12 @@ metafile = true
 
 [[files]]
 file = "mods/litematica.pw.toml"
-hash = "71cdc14f184cc75c25d9ec074348e531d77bb2e207b39927862e309922bac580"
+hash = "8d72aa2be5b9ea10d244b5fee0f1ef6c5df5aaa56c67b2b323bc485e123c18a8"
 metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "f1e46c17501f2778faee7a9389988b46689fff6a969c392f41fe262b72e80b6a"
+hash = "4906072aba45ef0bacdba28be961e73bbcbd4fc66b28365f548e70a998fbeaa1"
 metafile = true
 
 [[files]]
@@ -339,17 +339,17 @@ metafile = true
 
 [[files]]
 file = "mods/malilib.pw.toml"
-hash = "0f6872038c9ce86805e11e07560c9384d5fa7fe5b4c315c48ec0807571b64fc2"
+hash = "0776cb80decbbcdd922b7f7f190543ba8178db741214b51746180641ab405856"
 metafile = true
 
 [[files]]
 file = "mods/minihud.pw.toml"
-hash = "adbed6ebcc73f52622232c95fba95f5d1655dd2d286efef9df242a28ee96eb0e"
+hash = "e6e2ddb4ed1f7171ee83e80aea6250dadeaf638ae7ad96cb62dd1427636c3462"
 metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "ab92f67f7856b449b003113775d0a20a0034878de506c0953689eebe1582926d"
+hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
 metafile = true
 
 [[files]]
@@ -379,7 +379,7 @@ metafile = true
 
 [[files]]
 file = "mods/polymer.pw.toml"
-hash = "bf1fafcd2902a4428c3af127939833c9e36705ffff4f3da3e160230b35779680"
+hash = "651fa15d02748ed9dfabe5982007fb80097fd23c9a0f43fc24b1879f159e2152"
 metafile = true
 
 [[files]]
@@ -399,7 +399,7 @@ metafile = true
 
 [[files]]
 file = "mods/servux.pw.toml"
-hash = "82b4afb4d3443fea20eea0b062791a0c3482b4832d5805dfb54154c3d8ce4c4a"
+hash = "619688fdc417ac58f3c69415510a2060549442485fd50c874e01777d5f06f1c1"
 metafile = true
 
 [[files]]
@@ -414,7 +414,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "84b93e9946c9fc7e32dbb3434b56c30542a13ae21eb44a11a67cd428080c78ab"
+hash = "f28d04fb47f15af9fc3c13fc2637599b4faaf4b5a871c4c96194377c32d60128"
 metafile = true
 
 [[files]]
