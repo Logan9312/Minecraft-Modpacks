@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "cf540c03cafabfce9395617b0ff1802fef86bd242e98c2f361266a11373f374e"
+hash = "eb09393af8cc6e8a3d7a626b6a6b5a1cd0adc0b73ef22eccfcad893a7c6cebe2"
 
 [[files]]
 file = "SKIPPED_MODS.md"
-hash = "2a8f79a5e99e0872124a4eb648244e7aa08864ac0229d44517aac3e58feab8a5"
+hash = "5ef8b9ec07a261b6ba8a9cc4ff0c6247fac297d7a4127b9dc0975649ba5a5382"
 
 [[files]]
 file = "datapacks/Nubz Ancient Flowers_1.1.1-gurt26.4.zip"
@@ -190,6 +190,11 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "63d8fa91b019d512743f68ec9a88cd2dd4d0e431515f9cd559adaa3668598230"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "fe29ab4ddda83cb002a8dbc40ae5e272763664114d5d9525daa2e308f2289540"
 metafile = true
 
 [[files]]

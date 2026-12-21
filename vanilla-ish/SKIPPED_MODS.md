@@ -21,6 +21,5 @@
 ## Client mods awaiting 26.4 builds
 
 - Bundles Beyond
-- Continuity
 - Item Model Browser
 - Voxy
