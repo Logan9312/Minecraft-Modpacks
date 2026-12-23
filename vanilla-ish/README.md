@@ -6,7 +6,7 @@ Install it in a Minecraft 26.4.1 instance. A 26.4 client can't join Gurt after
 the 26.4.1 upgrade.
 
 - Minecraft 26.4.1, Fabric Loader 0.20.1, Fabric API 0.170.0+26.4.1.
-- 59 Modrinth mods pinned to 26.4.1 or 26.4 builds that accept 26.4.1, choosing
+- 60 Modrinth mods pinned to 26.4.1 or 26.4 builds that accept 26.4.1, choosing
   stable over preview. 14 are
   still alpha/beta/RC builds (Armor Poser, AudioPlayer, Camera Utils, Chat Signing
   Hider, Datapack Injector, Enhanced Groups, Inhabitor, ItemSwapper, Mod Menu,
@@ -29,6 +29,9 @@ entity, block entity, player file, scoreboard score and game rule survived; the 
 changed scores were the in-game clock. All 40 datapacks loaded, and the startup
 warnings matched the 26.4 run. A 26.4.1 client with the pack's 45 client mods
 applied every mixin with no new warnings.
+
+Connected Banners 0.5.56 was added afterwards. The same client check passes with it, and
+Gurt needs no change because the mod is client-only.
 
 The earlier 26.4 upgrade was tested the same way. All 13 placed Immersive Paintings
 survived it, and a 26.4 client joined a local server with voice chat connected.
