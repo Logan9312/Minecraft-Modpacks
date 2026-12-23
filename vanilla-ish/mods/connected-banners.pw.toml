@@ -1,0 +1,12 @@
+name = "Connected Banners"
+filename = "connected-banners-0.5.56-26.4-universal.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/HW6cPffu/versions/8Qn6pA8B/connected-banners-0.5.56-26.4-universal.jar"
+hash-format = "sha512"
+hash = "ac48ce655ce33b6830548fa823b1035017d2935b3b09795ebf755bedbd0bc1214b729ce9a1788ebcee84f81abb6f1652677262c48ebb2d18b302c5ea9782b55b"
+
+[update.modrinth]
+mod-id = "HW6cPffu"
+version = "8Qn6pA8B"

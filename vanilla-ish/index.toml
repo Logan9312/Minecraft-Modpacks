@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "bf5dc8bb411e849a2af5c6f3dc6bffbb9508003866758401281e5e341442cd7c"
+hash = "decbbc2719454f87c049fa0dac777c8237e71936248ce4acff0fc98948f33f19"
 
 [[files]]
 file = "SKIPPED_MODS.md"
@@ -190,6 +190,11 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "21ba14ab834244df5c29b1ea1a8235aea0fa5cff930d984ea89cd26a4c0e7cf8"
+metafile = true
+
+[[files]]
+file = "mods/connected-banners.pw.toml"
+hash = "ffc7bc5834461cd507f3f14e300779bf9bdbc4d091c164bbd0737446fbbaee5c"
 metafile = true
 
 [[files]]
