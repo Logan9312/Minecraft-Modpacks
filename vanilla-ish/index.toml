@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "eb09393af8cc6e8a3d7a626b6a6b5a1cd0adc0b73ef22eccfcad893a7c6cebe2"
+hash = "bf5dc8bb411e849a2af5c6f3dc6bffbb9508003866758401281e5e341442cd7c"
 
 [[files]]
 file = "SKIPPED_MODS.md"
-hash = "5ef8b9ec07a261b6ba8a9cc4ff0c6247fac297d7a4127b9dc0975649ba5a5382"
+hash = "5622ba15952bf111e8123bb8ce74016b8bcd214eaa861f9631a91fe7e365fe38"
 
 [[files]]
 file = "datapacks/Nubz Ancient Flowers_1.1.1-gurt26.4.zip"
@@ -189,7 +189,7 @@ metafile = true
 
 [[files]]
 file = "mods/clumps.pw.toml"
-hash = "63d8fa91b019d512743f68ec9a88cd2dd4d0e431515f9cd559adaa3668598230"
+hash = "21ba14ab834244df5c29b1ea1a8235aea0fa5cff930d984ea89cd26a4c0e7cf8"
 metafile = true
 
 [[files]]
@@ -233,11 +233,6 @@ hash = "775f415920e59c38615e4ddf7b0d47731e17b2951326c2508a2d836bc963a8a0"
 metafile = true
 
 [[files]]
-file = "mods/eunomia.pw.toml"
-hash = "3ef9361a0e033b0b1da415429af5097a4544cf97fb077c09f770cabf1c808da2"
-metafile = true
-
-[[files]]
 file = "mods/experimental-player-carts.pw.toml"
 hash = "2cc1695efdda357b2821ca6db31dd9a439654bc17f85a1e6f07f617abfa1b58e"
 metafile = true
@@ -264,7 +259,7 @@ metafile = true
 
 [[files]]
 file = "mods/forge-config-api-port.pw.toml"
-hash = "1b77980b532af0cb39a382ec796488d03e46d83b80e658c505f574f23d3e3a54"
+hash = "d3829bbeff5ab4d98970e1ceaec29536024f01d575fa816e15d31f8b0c9901cd"
 metafile = true
 
 [[files]]
@@ -319,7 +314,7 @@ metafile = true
 
 [[files]]
 file = "mods/libjf.pw.toml"
-hash = "86cf6585a6d97fdf830b8a567979a06527f1a967b00a23a1bc0dbaf20e8c1ce9"
+hash = "1e50c255ad5fbe70bd457fc4fae4dbd5e3455d5d3f28e014da3be90bbe1c968e"
 metafile = true
 
 [[files]]
@@ -389,7 +384,7 @@ metafile = true
 
 [[files]]
 file = "mods/respackopts.pw.toml"
-hash = "e7cc6aab99e91a619773880dd5c490b03099987fcdd6e83cb53a7dcfc8b72d2a"
+hash = "14af091183f36970ffd3c6d6d6020183fe1c5a9a4eb4f8f722375d339ba3542a"
 metafile = true
 
 [[files]]
@@ -450,11 +445,6 @@ metafile = true
 [[files]]
 file = "mods/waxable-item-frames.pw.toml"
 hash = "1189f7986b2460576b255b8bb3157960eae99630cac409a97ae35552970641c2"
-metafile = true
-
-[[files]]
-file = "mods/zannaghs-armor-hider.pw.toml"
-hash = "4a1bc23af4052e4b4f9aea8725336cec77a818d77c1a462a67c7a260c5adff92"
 metafile = true
 
 [[files]]

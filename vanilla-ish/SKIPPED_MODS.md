@@ -1,4 +1,4 @@
-# Mods dropped from the 26.3 pack
+# Mods dropped since the 26.3 pack
 
 ## Removed
 
@@ -10,6 +10,10 @@
 - **Silk**: needed only by BlueMap Marker Manager 2.1.x. BMM 2.2.0 for 26.4 doesn't
   use it.
 - **CICADA**: no mod in the pack depends on it.
+- **Armor Hider** was dropped in the move to 26.4.1, which it doesn't support. The
+  pack only installed it on the server, so players never had its settings screen,
+  and Gurt's `world/armor-hider.json` had no player settings.
+- **Eunomia**: needed only by Armor Hider.
 
 ## Server mods omitted
 
