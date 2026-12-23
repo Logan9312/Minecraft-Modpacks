@@ -1,13 +1,13 @@
-# Vanilla Ish — 26.4
+# Vanilla Ish — 26.4.1
 
-The pack used by Gurt. It's the same mod set as 26.4 Alpha 2, which Gurt has run
-since the 26.4 upgrade. The 26.3 pack is preserved in Git history.
+The pack used by Gurt. The 26.4 and 26.3 packs are preserved in Git history.
 
-Install it in a fresh Minecraft 26.4 instance. If you installed Alpha 1
-manually, remove the old AppleSkin JAR before launching.
+Install it in a Minecraft 26.4.1 instance. A 26.4 client can't join Gurt after
+the 26.4.1 upgrade.
 
-- Minecraft 26.4, Fabric Loader 0.20.1, Fabric API 0.170.0+26.4.1 (also supports 26.4).
-- 61 Modrinth mods pinned to 26.4 builds, choosing stable over preview. 14 are
+- Minecraft 26.4.1, Fabric Loader 0.20.1, Fabric API 0.170.0+26.4.1.
+- 59 Modrinth mods pinned to 26.4.1 or 26.4 builds that accept 26.4.1, choosing
+  stable over preview. 14 are
   still alpha/beta/RC builds (Armor Poser, AudioPlayer, Camera Utils, Chat Signing
   Hider, Datapack Injector, Enhanced Groups, Inhabitor, ItemSwapper, Mod Menu,
   Peek, Server Resource Pack Checker, Simple Voice Chat, Status, View Distance Fix).
@@ -18,15 +18,20 @@ manually, remove the old AppleSkin JAR before launching.
   runs on both sides and [Head Index](https://github.com/Logan9312/HeadIndex/releases/tag/v1.2.2-gurt26.4)
   runs on the server.
 - BlueMap Entities 1.6 and FabricExporter 1.0.22 use the same JARs as Gurt
-  on 26.3. Both load on 26.4.
+  on 26.3. Both load on 26.4.1.
 - See [SKIPPED_MODS.md](SKIPPED_MODS.md) for the mods dropped from the 26.3 pack.
 
 ## Testing
 
-Before deployment, a copy of Gurt was upgraded to 26.4 and checked against the
-original. No chunks, entities, player data or scoreboard data were lost. All 13
-placed Immersive Paintings survived the upgrade. The 45-mod client joined a local
-26.4 server with 47 mods and 28 datapacks, and voice chat connected.
+Before the 26.4.1 deployment, a copy of Gurt was started on 26.4.1 with this
+pack's 45 server mods and checked against the copy before the upgrade. Every chunk,
+entity, block entity, player file, scoreboard score and game rule survived; the only
+changed scores were the in-game clock. All 40 datapacks loaded, and the startup
+warnings matched the 26.4 run. A 26.4.1 client with the pack's 45 client mods
+applied every mixin with no new warnings.
+
+The earlier 26.4 upgrade was tested the same way. All 13 placed Immersive Paintings
+survived it, and a 26.4 client joined a local server with voice chat connected.
 
 ## Datapacks
 
@@ -37,5 +42,6 @@ placed Immersive Paintings survived the upgrade. The 45-mod client joined a loca
   from the `minecraft-26.4` branch of the fork. It has the same behaviour as Gurt's 26.3
   build, in the JSON format that 26.4 requires.
 - **Color Splash** (datapack and resource pack) and **ModelApplier** don't have 26.4
-  builds on Modrinth yet. Their entries still point at the 26.3 files, which load on 26.4.
-- **Universal Dying** is still the 1.26–1.26.2 zip. It loads on 26.4.
+  builds on Modrinth yet. Their entries still point at the 26.3 files, which load on 26.4.1.
+- **Universal Dying** is still the 1.26–1.26.2 zip. It loads on 26.4.1.
+- 26.4.1 uses the same data and resource pack formats as 26.4 (129 and 104).
