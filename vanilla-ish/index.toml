@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "decbbc2719454f87c049fa0dac777c8237e71936248ce4acff0fc98948f33f19"
+hash = "0da95a3e690b5d97549685362c0a1e681a645c07a871496d0eb2a0c0996ce8e4"
 
 [[files]]
 file = "SKIPPED_MODS.md"
@@ -234,7 +234,7 @@ metafile = true
 
 [[files]]
 file = "mods/etched-fabric.pw.toml"
-hash = "775f415920e59c38615e4ddf7b0d47731e17b2951326c2508a2d836bc963a8a0"
+hash = "80a1560749369e2fd4f7fd3d0d362262969e152a451e95153adc25241cf8e18f"
 metafile = true
 
 [[files]]
