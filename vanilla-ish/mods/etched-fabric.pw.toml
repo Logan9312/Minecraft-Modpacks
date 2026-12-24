@@ -1,8 +1,8 @@
 name = "Etched Fabric"
-filename = "etched-fabric-5.1.0-fabric.0-alpha.9.jar"
+filename = "etched-fabric-5.1.0-fabric.0-alpha.10.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Logan9312/etched-fabric-26.2/releases/download/v5.1.0-fabric.0-alpha.9/etched-fabric-5.1.0-fabric.0-alpha.9.jar"
+url = "https://github.com/Logan9312/etched-fabric-26.2/releases/download/v5.1.0-fabric.0-alpha.10/etched-fabric-5.1.0-fabric.0-alpha.10.jar"
 hash-format = "sha512"
-hash = "9f0db350fd5e417fbd4dccd054ca3218eb9b2070da17bf1bb85d2eb99cbc5cb0f737d83b5b4e154ee655141b44750308e0257177d17311b9ec2c0a16c045f280"
+hash = "4197b6e9ecaf4a6fd84368e756c093537ee282f24cc24b88cda860c9828c673b55b5ee9183d96773f887a83d0f25aed85543b40e9f1ffdf634af1116c2d5c93d"

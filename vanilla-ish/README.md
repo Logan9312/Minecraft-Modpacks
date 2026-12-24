@@ -11,7 +11,7 @@ the 26.4.1 upgrade.
   still alpha/beta/RC builds (Armor Poser, AudioPlayer, Camera Utils, Chat Signing
   Hider, Datapack Injector, Enhanced Groups, Inhabitor, ItemSwapper, Mod Menu,
   Peek, Server Resource Pack Checker, Simple Voice Chat, Status, View Distance Fix).
-- Etched 5.1.0-fabric.0-alpha.9 and Experimental Player Carts 0.1.6 come from
+- Etched 5.1.0-fabric.0-alpha.10 and Experimental Player Carts 0.1.6 come from
   their GitHub releases.
 - The pack pins two Gurt forks from GitHub.
   [Immersive Paintings](https://github.com/Logan9312/ImmersivePaintings/releases/tag/v0.0.1-gurt26.4)
