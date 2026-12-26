@@ -209,7 +209,7 @@ metafile = true
 
 [[files]]
 file = "mods/durability-tooltip.pw.toml"
-hash = "328e21e07cbf4c95ea465571eb368e85cd033fedfbbc3f2e2eceb1d28a9f6162"
+hash = "ae08bba9f61d1ccb8f8813552038a359b6ad711e9ea43df7566afa476ea85d40"
 metafile = true
 
 [[files]]
@@ -244,7 +244,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "dba3b233ae8f967a94f5a3a0db984cbb8f5e6322aed789a4cc26654377c781d3"
+hash = "f996947547f69eeda36f88b4d670cade34651c875e1b1ca39ea92a5fddad487c"
 metafile = true
 
 [[files]]
@@ -339,7 +339,7 @@ metafile = true
 
 [[files]]
 file = "mods/luckperms.pw.toml"
-hash = "96b06c7a3940a7ce9fd030e65b583a132caed2ac724b8736f3f7621caf14217a"
+hash = "235f20d07186b6bd54268b2b74fc6ba26c47cddc7730b344f3fbe640cdd1230b"
 metafile = true
 
 [[files]]
@@ -429,7 +429,7 @@ metafile = true
 
 [[files]]
 file = "mods/spark.pw.toml"
-hash = "407e60e79ea2152ad93c6ac519d41b76f5363a86a6f6853dc2d5874411b86ca0"
+hash = "98e7071ea758048ef443fd63e6ed7849bfa1eb31d193a407bc153fa75538ea59"
 metafile = true
 
 [[files]]
