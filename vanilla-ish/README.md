@@ -14,7 +14,7 @@ the 26.4.1 upgrade.
 - Etched 5.1.0-fabric.0-alpha.10 and Experimental Player Carts 0.1.6 come from
   their GitHub releases.
 - The pack pins two Gurt forks from GitHub.
-  [Immersive Paintings](https://github.com/Logan9312/ImmersivePaintings/releases/tag/v0.0.1-gurt26.4)
+  [Immersive Paintings](https://github.com/Logan9312/ImmersivePaintings/releases/tag/v0.8.3-gurt26.4)
   runs on both sides and [Head Index](https://github.com/Logan9312/HeadIndex/releases/tag/v1.2.2-gurt26.4)
   runs on the server.
 - BlueMap Entities 1.6 and FabricExporter 1.0.22 use the same JARs as Gurt
@@ -32,6 +32,11 @@ applied every mixin with no new warnings.
 
 Connected Banners 0.5.56 was added afterwards. The same client check passes with it, and
 Gurt needs no change because the mod is client-only.
+
+Immersive Paintings 0.8.3 was tested on a copy of Gurt's painting chunks. All 13 placed
+paintings came through two save cycles unchanged, and a 26.4.1 client with the pack's mods
+showed them, uploaded a new one and changed its depth. The server and every client need the
+same version.
 
 The earlier 26.4 upgrade was tested the same way. All 13 placed Immersive Paintings
 survived it, and a 26.4 client joined a local server with voice chat connected.
