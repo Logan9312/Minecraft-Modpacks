@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "0da95a3e690b5d97549685362c0a1e681a645c07a871496d0eb2a0c0996ce8e4"
+hash = "816666b3cbf2d957472178c87ea0d46ae3171f51e6313842bd74213410c105bd"
 
 [[files]]
 file = "SKIPPED_MODS.md"
@@ -289,7 +289,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-paintings.pw.toml"
-hash = "c170cd59445f0c045973254745c4f543b073c4d590342837174d8888f856d4ba"
+hash = "af56b7cec2d6cb5f395266f4bc4c951378e7dd067d3772cf7ecb513ea6f29cc3"
 metafile = true
 
 [[files]]
