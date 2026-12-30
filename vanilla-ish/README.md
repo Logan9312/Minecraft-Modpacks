@@ -5,11 +5,14 @@ The pack used by Gurt. The 26.4 and 26.3 packs are preserved in Git history.
 Install it in a Minecraft 26.4.1 instance. A 26.4 client can't join Gurt after
 the 26.4.1 upgrade.
 
-- Minecraft 26.4.1, Fabric Loader 0.20.1, Fabric API 0.170.0+26.4.1.
-- 60 Modrinth mods pinned to 26.4.1 or 26.4 builds that accept 26.4.1, choosing
-  stable over preview. 14 are
-  still alpha/beta/RC builds (Armor Poser, AudioPlayer, Camera Utils, Chat Signing
-  Hider, Datapack Injector, Enhanced Groups, Inhabitor, ItemSwapper, Mod Menu,
+- Minecraft 26.4.1, Fabric Loader 0.20.1, Fabric API 0.170.1+26.4.1.
+- The pack includes 68 mods. AppleSkin 3.0.10 for 26.4 runs on both sides.
+  Item Model Browser 1.5.2 runs on the client.
+- Durability Tooltip 1.3.0.1 requires Papyrus Config Library, which replaces
+  SuperMartijn642's Config Library. The pack includes Papyrus 1.1.0.
+- 14 of the 64 Modrinth mods are alpha, beta or release candidate builds
+  (Armor Poser, AudioPlayer, Camera Utils, Chat Signing Hider,
+  Datapack Injector, Enhanced Groups, Inhabitor, ItemSwapper, Mod Menu,
   Peek, Server Resource Pack Checker, Simple Voice Chat, Status, View Distance Fix).
 - Etched 5.1.0-fabric.0-alpha.10 and Experimental Player Carts 0.1.6 come from
   their GitHub releases.
@@ -22,6 +25,9 @@ the 26.4.1 upgrade.
 - See [SKIPPED_MODS.md](SKIPPED_MODS.md) for the mods dropped from the 26.3 pack.
 
 ## Testing
+
+With AppleSkin and Item Model Browser back in the pack, a 26.4.1 client with
+all 48 client mods joined a local test server running all 46 server mods.
 
 Before the 26.4.1 deployment, a copy of Gurt was started on 26.4.1 with this
 pack's 45 server mods and checked against the copy before the upgrade. Every chunk,

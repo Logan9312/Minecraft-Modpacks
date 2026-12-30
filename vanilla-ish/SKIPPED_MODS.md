@@ -2,8 +2,6 @@
 
 ## Removed
 
-- AppleSkin 3.0.10 crashes the 26.4 client on startup. It is omitted from both
-  sides until a compatible build is available.
 - **Straw Statues**: no statues are placed on Gurt. They appear only in recipe-book
   data.
 - **Puzzles Lib**: needed only by Straw Statues.
@@ -25,5 +23,4 @@
 ## Client mods awaiting 26.4 builds
 
 - Bundles Beyond
-- Item Model Browser
 - Voxy
