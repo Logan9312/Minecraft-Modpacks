@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "816666b3cbf2d957472178c87ea0d46ae3171f51e6313842bd74213410c105bd"
+hash = "ca9a52278fddb1f4f3b5d88521926676be1300a90a20ce45c06fecaaf2e3aff8"
 
 [[files]]
 file = "SKIPPED_MODS.md"
-hash = "5622ba15952bf111e8123bb8ce74016b8bcd214eaa861f9631a91fe7e365fe38"
+hash = "d10f53cf45f3904b0ad99df412476a08dcf070f2b2305d6fbb7929945eacc58d"
 
 [[files]]
 file = "datapacks/Nubz Ancient Flowers_1.1.1-gurt26.4.zip"
@@ -128,6 +128,11 @@ hash = "19201c221d0e786aed1fd33af8faf7fbf143fb9d8f7f950d669fe513a9d63bce"
 metafile = true
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "2f2051025788edb8f8b1095312a76feef2c5a999be6753fb335fb8fb8b77ef5c"
+metafile = true
+
+[[files]]
 file = "mods/armor-poser.pw.toml"
 hash = "fc0a582e494968a7189faed7a951e453d4f0038227891c62a666eadd032b746f"
 metafile = true
@@ -169,7 +174,7 @@ metafile = true
 
 [[files]]
 file = "mods/chat-heads.pw.toml"
-hash = "0d1b5809ad943eb5f981fed8e44edade646c8a4456c1dec68a39ebf71c3429f2"
+hash = "0bfc703c430824c6b67b48fa77a47fe1e23d44ad862a35fb5dde2a3d36812ad6"
 metafile = true
 
 [[files]]
@@ -209,12 +214,12 @@ metafile = true
 
 [[files]]
 file = "mods/durability-tooltip.pw.toml"
-hash = "ae08bba9f61d1ccb8f8813552038a359b6ad711e9ea43df7566afa476ea85d40"
+hash = "eec1b65d29871cb5c000e244c617d17188df064ed44d48aa418fc8f9617e9f89"
 metafile = true
 
 [[files]]
 file = "mods/elytra-trims.pw.toml"
-hash = "c57c0740f23137ef16f359a8160364f2a94d3d0281761213e0749864d7a5a7c5"
+hash = "e04bc33325387d9106c045cd0b1c3cfebe0a45daee1960dd49156e6cc8fab243"
 metafile = true
 
 [[files]]
@@ -324,7 +329,7 @@ metafile = true
 
 [[files]]
 file = "mods/litematica.pw.toml"
-hash = "8d72aa2be5b9ea10d244b5fee0f1ef6c5df5aaa56c67b2b323bc485e123c18a8"
+hash = "e45bec9a3ef04d5ac6e655969edc263af118c3def55a73c8d1755bea95ce3a35"
 metafile = true
 
 [[files]]
@@ -344,12 +349,17 @@ metafile = true
 
 [[files]]
 file = "mods/malilib.pw.toml"
-hash = "0776cb80decbbcdd922b7f7f190543ba8178db741214b51746180641ab405856"
+hash = "be7c7734049b82a942342c6e513cb828e9ffc61fcb3425ebea14229cb1fddd68"
 metafile = true
 
 [[files]]
 file = "mods/minihud.pw.toml"
-hash = "e6e2ddb4ed1f7171ee83e80aea6250dadeaf638ae7ad96cb62dd1427636c3462"
+hash = "0d749aa5f9749ca11fa2b018368550bf340ac645669cd2ef11705d9279b890d5"
+metafile = true
+
+[[files]]
+file = "mods/model-browser.pw.toml"
+hash = "3cc7fd3a949b2a49676eefa15060e9c873d74187d599716e4e241285a648af86"
 metafile = true
 
 [[files]]
@@ -439,7 +449,7 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
-hash = "8ea4631a251f87f1592be119333bd787ead34a939bd16427e9d0320b4a56d7a5"
+hash = "cfe3759dd48ad95c2add4aedd4f2ccc2ad8e4cf0742c72e1a59bb74454746fa7"
 metafile = true
 
 [[files]]

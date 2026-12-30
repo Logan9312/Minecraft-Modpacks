@@ -1,0 +1,13 @@
+name = "Item Model Browser"
+filename = "modelbrowser-1.5.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/QgDZY2Yg/versions/X0CiUpFl/modelbrowser-1.5.2.jar"
+hash-format = "sha512"
+hash = "eb77ea9baece2ac9aa66c425932c3bdb721b4c343b5b278e96116e6de6caf2d33392a9aaabc33d92d771aa5225b6668374bb067e55abffa5947493b81f369009"
+
+[update]
+[update.modrinth]
+mod-id = "QgDZY2Yg"
+version = "X0CiUpFl"
